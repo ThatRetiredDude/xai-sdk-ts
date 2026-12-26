@@ -1474,3 +1474,6 @@ Report suspected vulnerabilities privately as described in [SECURITY.md](./SECUR
 ## License
 
 Licensed under the [Apache License 2.0](./LICENSE).
+
+## HO HO HO MERRY CHRITSMAS... thanks for the shares, bruv — love your rockets
+<!-- advisory-M1 -->
